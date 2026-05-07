@@ -1,0 +1,15 @@
+[package]
+name = "proxy"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk = { version = "21.7.6", features = ["alloc"] }
+
+[dev-dependencies]
+soroban-sdk = { version = "21.7.6", features = ["testutils"] }
+implementation_v1 = { path = "../implementation_v1" }
+implementation_v2 = { path = "../implementation_v2" }
